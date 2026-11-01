@@ -1,0 +1,22 @@
+theme = "kanagawa"
+
+[editor]
+evil = true
+line-number = "relative"
+cursorline = true
+cursorcolumn = true
+bufferline = "multiple"
+color-modes = true
+
+[editor.whitespace]
+render = "all"
+
+[editor.indent-guides]
+render = true
+
+[keys.normal]
+C-r = "redo"
+
+[keys.select]
+tab = "indent"
+S-tab = "unindent"
