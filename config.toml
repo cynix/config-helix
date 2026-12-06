@@ -1,7 +1,6 @@
 theme = "kanagawa"
 
 [editor]
-evil = true
 line-number = "relative"
 cursorline = true
 cursorcolumn = true
@@ -13,10 +12,3 @@ render = "all"
 
 [editor.indent-guides]
 render = true
-
-[keys.normal]
-C-r = "redo"
-
-[keys.select]
-tab = "indent"
-S-tab = "unindent"
