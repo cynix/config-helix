@@ -12,3 +12,9 @@ render = "all"
 
 [editor.indent-guides]
 render = true
+
+[keys.normal]
+ret = "repeat_last_motion"
+
+[keys.select]
+ret = "repeat_last_motion"
